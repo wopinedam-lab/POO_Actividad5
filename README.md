@@ -8,3 +8,5 @@ Estudiante: Wolfgang Alejandro Pineda Misas
 Docente: Walter Hugo Arboleda Mazo
 
 ## Ejercicios
+- [Ejercicio_8.4](./Ejercicio_8.4.py)
+- [Ejercicio_8.5](./Ejercicio_8.5.py)
